@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        table {
+            background-color: brown;
+        }
+
+        table, tr, th, td {
+            color: blanchedalmond;
+            border: 5px solid burlywood;
+            border-collapse: collapse;
+        }
+
+        tr, th, td {
+            padding-inline: 10px;
+            text-align: center;
+            height: 20px;
+            width: 30px;
+        }
+
+        #row_big {
+            height: 200px;
+        }
+    </style>
+    <title>Таблиця</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th rowspan="2">Прізвище</th>
+            <th rowspan="2" colspan="2">Ім'я</th>
+            <th>Група</th>
+        </tr>
+        <tr>
+            <th>Дата</th>
+        </tr>
+        <tr>
+            <td> </td>
+            <td> </td>
+            <td> </td>
+            <td> </td>
+        </tr>
+        <tr id="row_big">
+            <td> </td>
+            <td colspan="2"> </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> </td>
+            <td rowspan="2" colspan="2"> </td>
+            <td rowspan="2"> </td>
+        </tr>
+          <tr>
+            <td> </td>
+        </tr>
+    </table>
+</body>
+</html>
